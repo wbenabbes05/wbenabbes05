@@ -27,7 +27,7 @@ I am a passionate Front-End Developer with a strong focus on creating responsive
 
 ## 🔹 Contact Me
 - 📧 Email: [wbenabbes05@gmail.com](mailto:wbenabbes05@gmail.com)  
-
+- 💼 LinkedIn: [linkedin.com/in/wassim-benabbes-8a2b43236](https://linkedin.com/in/wassim-benabbes-8a2b43236)  
 
 ---
 
